@@ -1,0 +1,139 @@
+* {
+    border-radius: 10px;
+    font-family: FiraMono Nerd Font, Symbols Nerd Font;
+    font-size: 12px;
+}
+
+/* ЦВЕТА */
+@define-color bg #414756;         /* primary.background */
+@define-color fg #b5bbcd;         /* primary.foreground */
+@define-color red #f28b9c;        /* normal.red */
+@define-color blue #5c7dc6;       /* normal.blue */
+@define-color green #0fe0c0;      /* normal.green */
+@define-color yellow #f5e045;     /* normal.yellow */
+@define-color orange #ffaf00;     /* сохраняем как акцентный */
+@define-color violet #e096aa;     /* bright.magenta */
+@define-color gray #2d3441;       /* затемненный bg */
+@define-color gray2 #8c94a8;      /* светлее foreground */
+
+/* ОСНОВНОЙ ФОН */
+window#waybar {
+    background-color: @bg;
+    color: @fg;
+    border: 1px solid @blue;
+}
+
+/* ВОРКСПЕЙСЫ */
+#workspaces button {
+    padding: 0px 5px;
+    margin: 3px 5px;
+    background-color: @gray;
+    color: @gray2;
+    border-radius: 10px;
+}
+#workspaces button:hover {
+    background: @blue;
+    color: @bg;
+}
+#workspaces button.focused {
+    background: @blue;
+    color: @bg;
+    box-shadow: inset 0 -2px @green;
+}
+#workspaces button.urgent {
+    background-color: @red;
+    color: @bg;
+}
+
+/* МОДУЛИ */
+#custom-menu {
+    color: @bg;
+    background: linear-gradient(90deg, @blue 10%, @gray 80%);
+    padding: 0px 10px;
+    margin: 5px 10px;
+}
+
+#clock {
+    padding: 0px 10px;
+    margin: 5px 0px;
+    color: @fg;
+    background-color: @gray;
+    border-radius: 10px 0px 0px 10px;
+}
+
+#custom-weather {
+    padding: 0px 10px;
+    margin: 5px 0px;
+    color: @fg;
+    background: @gray;
+    border-radius: 0px 10px 10px 0px;
+}
+
+#custom-cmus {
+    padding: 0px 10px;
+    margin: 5px 5px;
+    color: @fg;
+    background: @gray;
+}
+
+#tray {
+    padding: 0px 10px;
+    margin: 5px 5px;
+    color: @fg;
+    background: @gray;
+}
+
+#language {
+    padding: 0px 10px;
+    margin: 5px 10px;
+    color: @fg;
+    background: linear-gradient(90deg, @blue 10%, @gray 90%);
+    font-weight: bold;
+}
+
+#pulseaudio {
+    padding: 0px 10px 0px 10px;
+    margin: 5px 0px 5px 5px;
+    color: @fg;
+    background: @gray;
+    border-radius: 10px 0px 0px 10px;
+}
+
+#cpu {
+    padding: 0px 10px;
+    margin: 5px 0px;
+    color: @fg;
+    background: @gray;
+    border-radius: 0px;
+}
+
+#memory {
+    padding: 0px 10px;
+    margin: 5px 0px;
+    color: @fg;
+    background: @gray;
+    border-radius: 0px;
+}
+
+#battery {
+    padding: 0px 10px 0px 5px;
+    margin: 5px 0px;
+    color: @fg;
+    background: @gray;
+    border-radius: 0px 10px 10px 0px;
+}
+
+#custom-nmtui {
+    padding: 0px 10px;
+    margin: 5px 0px;
+    color: @fg;
+    background: @gray;
+    border-radius: 0px;
+}
+
+#custom-power {
+    color: @bg;
+    background: linear-gradient(90deg, @red 20%, @gray 100%);
+    padding: 0px 10px;
+    margin: 5px 10px;
+}

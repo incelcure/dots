@@ -1,0 +1,91 @@
+# width
+width=250
+# height
+height=300
+
+# hide submenu
+no_actions=true
+# hide scrollbar
+hide_scroll=true
+
+# number of columns
+columns=1
+# icon size
+image_size=0
+# search bar prompt text
+prompt=search
+# default terminal
+term=alacritty
+
+______________________________________________________________________________
+
+
+#MAIN
+
+#insensitive=false enables case-insensitive search
+#filter_rate=RATE update speed of results in milliseconds
+#sort_order=ORDER sort order, default and alphabetical
+#matching=contains or fuzzy matching mode
+#dynamic_lines=true supposedly makes window shrink to results, does not work for me
+#exec_search=true search triggered by two enters, does not work for me
+
+
+#APPEARANCE
+
+xoffset=10
+#x=OFFSET same as xoffset
+yoffset=10
+#y=OFFSET same as yoffset
+#lines=LINES sets height in lines instead of pixels
+#hide_search=false hide the search panel
+#gtk_dark=false enable dark theme variant if available
+#password=* replaces all text with specified character, like a password
+#orientation=horizontal or vertical
+#allow_markup=false some markup feature
+#allow_images=false some image handling feature
+
+
+#POSITION
+
+#layer=LAYER layer on which wofi will run: background, bottom, top, overlay
+#location=LOCATION wofi position center 0, top_left 1, top 2, top_right 3, right 4, bottom_right 5, bottom 6, bottom_left 7, left 8
+#normal_window=false if true, wofi runs in a normal window
+
+
+#KEYBINDINGS
+
+#key_up=KEY key for moving up
+#key_down=KEY key for moving down
+#key_left=KEY key for moving left
+#key_right=KEY key for moving right
+#key_forward=KEY key for moving forward
+#key_backward=KEY key for moving backward
+#key_submit=KEY key for submitting (enter)
+#key_exit=KEY key for exiting
+#key_pgup=KEY key for page up
+#key_pgdn=KEY key for page down
+#key_expand=KEY unknown
+#key_hide_search=KEY key to hide the search bar
+
+
+
+
+
+#cache_file=PATH specify cache file, unknown what this does
+#parse_search=BOOL something with image sequences
+
+#search=STRING specify what to search immediately upon launch, unknown how this works
+#monitor=STRING apparently monitor on which to run wofi
+
+#halign=center horizontal alignment: start, end, or center
+#content_halign=center horizontal content alignment: start, end, or center
+#valign=center vertical alignment: start, end, or center
+
+#line_wrap=word word wrap mode, unknown what this does
+#global_coords=false something with global coordinate calculations for positioning
+
+#color=PATH path to color file
+#colors=PATH something with colors, like multiple files
+
+#show=run drun dmenu method for searching executables
+#

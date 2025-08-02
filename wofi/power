@@ -1,0 +1,87 @@
+# width
+width=330
+# height
+height=30
+
+# hide submenu
+no_actions=true
+# hide scrollbar
+hide_scroll=true
+
+# number of columns
+columns=1
+# icon size
+image_size=20
+# search bar prompt text (empty here)
+
+# default terminal
+term=kitty
+
+______________________________________________________________________________
+
+
+#MAIN
+
+#insensitive=false enables case-insensitive search
+#filter_rate=RATE update speed of results in milliseconds
+#sort_order=ORDER sort order, default and alphabetical
+#matching=contains or fuzzy matching mode
+#dynamic_lines=true supposedly shrinks window to results, does not work for me
+#exec_search=true search activated by double enter, does not work for me
+
+
+#APPEARANCE
+
+xoffset=1540
+#x=OFFSET same as xoffset
+yoffset=10
+#y=OFFSET same as yoffset
+#lines=LINES sets height in lines instead of pixels
+hide_search=true
+#gtk_dark=false enables dark theme variant if available
+#password=* replaces all text with specified character, like password mode
+#orientation=horizontal or vertical
+#allow_markup=false some markup feature, unknown
+#allow_images=false some image processing feature, unknown
+
+
+#POSITION
+
+#layer=LAYER layer on which wofi will run: background, bottom, top, overlay
+#location=LOCATION wofi position center 0, top_left 1, top 2, top_right 3, right 4, bottom_right 5, bottom 6, bottom_left 7, left 8
+normal_window=false
+
+
+#KEYBINDINGS
+
+#key_up=KEY key for moving up
+#key_down=KEY key for moving down
+#key_left=KEY key for moving left
+#key_right=KEY key for moving right
+#key_forward=KEY key for moving forward
+#key_backward=KEY key for moving backward
+#key_submit=KEY key for submitting (enter)
+#key_exit=KEY key for exiting
+#key_pgup=KEY key for page up
+#key_pgdn=KEY key for page down
+#key_expand=KEY unknown
+#key_hide_search=KEY key to hide the search bar
+
+#cache_file=PATH specify cache file, unknown purpose
+#parse_search=BOOL something about image sequences, unknown
+
+#search=STRING specify what to search immediately upon opening, unknown how it works
+#monitor=STRING apparently specifies the monitor to launch wofi on
+
+#halign=center horizontal alignment: start, end, or center
+#content_halign=center content horizontal alignment: start, end, or center
+#valign=center vertical alignment: start, end, or center
+
+#line_wrap=word word wrap mode, unknown purpose
+#global_coords=false something to do with global coordinate calculations for positioning
+
+#color=PATH path to colors file
+#colors=PATH something to do with colors, like multiple files
+
+#show=run drun dmenu method to search executables
+#mode=MODE same as show

@@ -1,0 +1,61 @@
+* {
+    font-family: FiraMono Nerd Font;
+    font-size: 12px;
+    border: none;
+    outline: none;
+}
+
+window {
+    background-color: #414756;
+    border-radius: 10px;
+    border: 1px solid #5c7dc6;
+}
+
+#input {
+    margin: 10px 0;
+    padding: 8px 12px;
+    border-radius: 8px;
+    background-color: #2d3441;
+    color: #b5bbcd;
+    border: 1px solid #5c7dc6;
+}
+
+#inner-box {
+    background-color: #414756;
+    color: #b5bbcd;
+    padding: 5px;
+}
+
+#outer-box {
+    margin: 15px;
+    padding: 0;
+    background-color: #414756;
+}
+
+#scroll {
+    margin: 5px 0;
+}
+
+#text {
+    padding: 6px 8px;
+    color: #b5bbcd;
+}
+
+#entry:nth-child(even) {
+    background-color: #363d49;
+}
+
+#entry:selected {
+    background-image: linear-gradient(90deg, #5c7dc6 10%, #00a8e0 90%);
+    color: #ffffff;
+    border-radius: 8px;
+}
+
+#text:selected {
+    color: #ffffff;
+    text-shadow: none;
+}
+
+#img {
+    padding: 0 8px 0 0;
+}

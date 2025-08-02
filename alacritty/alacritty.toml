@@ -1,0 +1,48 @@
+[colors.bright]
+black = "#b5bbcd"
+blue = "#00c7df"
+cyan = "#6aefff"
+green = "#a0f5a0"
+magenta = "#e096aa"
+red = "#ffb3b3"
+white = "#ffffff"
+yellow = "#ffff90"
+
+[colors.normal]
+black = "#414756"
+blue = "#5c7dc6"
+cyan = "#00a8e0"
+green = "#0fe0c0"
+magenta = "#b05c70"
+red = "#f28b9c"
+white = "#b5bbcd"
+yellow = "#f5e045"
+
+[colors.primary]
+background = "#414756"
+foreground = "#b5bbcd"
+
+[colors.cursor]
+cursor = "CellForeground"
+text = "CellBackground"
+
+[font]
+size = 9.0
+
+[font.bold]
+family = "FiraMono Nerd Font"
+style = "Bold"
+
+[font.normal]
+family = "FiraMono Nerd Font"
+style = "Regular"
+
+[scrolling]
+history = 100
+
+[window]
+opacity = 0.65
+
+[window.padding]
+x = 15
+y = 15

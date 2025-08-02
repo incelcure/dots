@@ -1,0 +1,143 @@
+{
+// BAR SETTINGS
+	"layer": "top", // Слой на котором расположен вайбар
+	"position": "top", // Положение бара (top|bottom|left|right)
+	"height": 30, // Высота бара
+	"width": 1900, // Ширина бара
+	"margin-top": 7, // Отступ снизу
+
+    
+// MODULES
+	"modules-left": ["custom/menu", "sway/workspaces"],
+	"modules-center": ["clock", "custom/weather", "tray"],
+	"modules-right": ["custom/cmus", "sway/language", "pulseaudio", "custom/nmtui", "cpu", "memory", "battery", "custom/power"],
+
+
+// WORKSPACES BUTTONS
+	"sway/workspaces": {
+	"disable-scroll": false,
+	"all-outputs": true,
+	"format": "{icon}",
+	"format-icons": {
+		"1": "1",
+		"2": "2",
+		"3": "3",
+		"4": "4",
+		"5": "5",
+		"6": "6",
+		"7": "7",
+		},
+	"tooltip": false
+	},
+
+
+// MENU
+	"custom/menu": {
+	"format": "<span color=\"#f5f7fa\">{icon}</span>",
+	"format-icons": {"default": ["󰣇"]},
+	"on-click": "set $menu dmenu_path | wofi --show drun -I -c ~/.config/wofi/config -s ~/.config/wofi/style.css | xargs swaymsg exec --",
+	"escape": true,
+	"tooltip": false
+	},
+
+
+// CLOCK
+	"clock": {
+	"format": "<span color=\"#202020\"></span> {:%H:%M %p}",
+	"tooltip": false
+	},
+
+
+// WEATHER
+	"custom/weather": {
+	"format": "{}",
+	"interval": 10,
+	"exec": "~/.config/scripts/weather.sh",
+	"tooltip": false
+	},
+
+
+// TRAY
+	"tray": {
+	"icon-size": 16,
+	"spacing": 10,
+	"tooltip": false
+	},
+
+
+// CMUS
+	"custom/cmus": {
+	"format": " {}",
+	//"max-length": 25,
+	"interval": 1,
+	"exec": "cmus-remote -C \"format_print '%F'\"",
+	"exec-if": "pgrep cmus",
+	"on-click": "cmus-remote -u",
+	"on-scroll-up": "cmus-remote --next",
+	"on-scroll-down": "cmus-remote --prev",
+	"escape": true,
+	"tooltip": false
+	},
+
+
+// LANGUAGE
+	"sway/language": {
+		"format": "{}",
+		"on-click": "swaymsg input type:keyboard xkb_switch_layout next",
+	},
+
+
+// PULSEAUDIO
+	"pulseaudio": {
+	"scroll-step": 5,
+	"format": "{icon} {volume}%",
+	"format-bluetooth": "{volume}% {icon} {format_source}",
+	"format-bluetooth-muted": " {icon} {format_source}",
+	"format-muted": " {format_source}",
+	"format-source": "{volume}% ",
+	"format-source-muted": "",
+	"format-icons": {
+		"headphone": "",
+		"hands-free": "",
+		"headset": "",
+		"phone": "",
+		"portable": "",
+		"car": "",
+		"default": ["", "", ""]
+	},
+	"on-click": "pavucontrol",
+	"tooltip": false
+	},
+
+
+// CPU LOAD
+	"cpu": {
+	"format": " {usage}%",
+	"tooltip": false
+	},
+
+
+// MEMORY LOAD
+	"memory": {
+	"format": " {}%"
+	},
+	
+// BATTERY
+	"battery": {
+	"format": " {capacity}%",
+	},
+	
+// WIFI
+	"custom/nmtui": {
+	"format": "",
+	"tooltip": "Open Network Manager TUI",
+	"on-click": "nmtui",
+	},
+
+// POWER MENU
+	"custom/power": {
+	"format": "<span color=\"#f5f7fa\">{icon}</span>",
+	"format-icons": {"default": [""]},
+	"on-click": "~/.config/scripts/power.sh",
+	},
+}
